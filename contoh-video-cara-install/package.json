@@ -1,0 +1,23 @@
+{
+  "name": "video-cara-install-buat-video-explainer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video tutorial 9:16 cara install paket buat-video-explainer di komputer lain (Remotion 4, 60 fps)",
+  "scripts": {
+    "studio": "remotion studio",
+    "compositions": "remotion compositions",
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render FE-cara-install-bve out/cara-install-bve.mp4 --codec=h264 --concurrency=4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Remotion build & rendered output
+out/
+**/out/
+.remotion/
+**/.remotion/
+dist/
+build/
+
+# Large media & archives (upload to GitHub Releases instead)
+*.mp4
+*.mov
+*.zip
+
+# Secrets & local configs
+.env
+.env.*
+config/api_keys.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
